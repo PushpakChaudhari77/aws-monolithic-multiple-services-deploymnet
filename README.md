@@ -15,10 +15,10 @@ mysql -h microservices.cuk1or8kdbv9.us-east-1.rds.amazonaws.com -u admin -pCloud
 ```
 - change the rds details inn app.py
 - create the environnmnet in server for python applicationn deploymnet
-  ```
+```
 python3 -m venv venv
 source venv/bin/activate
-  ```
+```
 - Install requriments.txt
 ```
 pip install -r requirements.txt
